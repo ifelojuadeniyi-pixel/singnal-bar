@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGNAL BAR | Digital Menu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #000;
+        }
+
+        /* The Background: African Instruments Pattern */
+        .bg-image {
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                              url('https://images.unsplash.com/photo-1511100747873-1f1966ba4736?q=80&w=2000'); /* Placeholder for African Instruments */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* Transparent Glass Header & Container */
+        .menu-container {
+            background: rgba(255, 255, 255, 0.1); /* Transparent white */
+            backdrop-filter: blur(15px); /* Frosty glass effect */
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            width: 100%;
+            max-width: 500px;
+            padding: 30px;
+            margin-top: 20px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-family: 'Syncopate', sans-serif;
+            color: #ffcc00; /* Vibrant Gold/African Sunshine color */
+            font-size: 2.5rem;
+            margin: 0;
+            letter-spacing: 8px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .bar-tagline {
+            color: #fff;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            margin-top: 10px;
+        }
+
+        /* Menu Grid */
+        .category-block {
+            margin-bottom: 35px;
+        }
+
+        .category-title {
+            font-family: 'Syncopate', sans-serif;
+            color: #00ffcc; /* Teal accent */
+            font-size: 1.2rem;
+            border-bottom: 2px solid #ffcc00;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 12px;
+        }
+
+        .item-name {
+            color: #fff;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .dots {
+            flex: 1;
+            border-bottom: 1px dotted rgba(255,255,255,0.3);
+            margin: 0 10px;
+        }
+
+        .item-price {
+            color: #ffcc00;
+            font-weight: bold;
+            font-family: 'Syncopate', sans-serif;
+        }
+
+        footer {
+            margin-top: 30px;
+            text-align: center;
+            color: rgba(255,255,255,0.5);
+            font-size: 0.7rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-image">
+        
+        <header>
+            <h1>SIGNAL BAR</h1>
+            <div class="bar-tagline">Rhythm & Spirits</div>
+        </header>
+
+        <div class="menu-container">
+            
+            <div class="category-block">
+                <div class="category-title">Signature Cocktails</div>
+                <div class="menu-item">
+                    <span class="item-name">The Afro-Beat</span>
+                    <span class="dots"></span>
+                    <span class="item-price">₦5,500</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Talking Drum Sour</span>
+                    <span class="dots"></span>
+                    <span class="item-price">₦4,800</span>
+                </div>
+            </div>
+
+            <div class="category-block">
+                <div class="category-title">Cold Beers</div>
+                <div class="menu-item">
+                    <span class="item-name">Premium Lager</span>
+                    <span class="dots"></span>
+                    <span class="item-price">₦1,200</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Stout (Large)</span>
+                    <span class="dots"></span>
+                    <span class="item-price">₦1,800</span>
+                </div>
+            </div>
+
+            <div class="category-block">
+                <div class="category-title">Spirits</div>
+                <div class="menu-item">
+                    <span class="item-name">Aged Whiskey</span>
+                    <span class="dots"></span>
+                    <span class="item-price">₦3,500</span>
+                </div>
+                <div class="menu-item">
+                    <span class="item-name">Gin & Tonic</span>
+                    <span class="dots"></span>
+                    <span class="item-price">₦3,000</span>
+                </div>
+            </div>
+
+            <footer>
+                <p>SCAN FOR NEW VIBES DAILY • SIGNAL BAR 2026</p>
+            </footer>
+
+        </div>
+    </div>
+
+</body>
+</html>
